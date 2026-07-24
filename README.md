@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Antonella Mamani
+# 👋 ¡Hola! Soy Antonella Deborah Mamani
 
 💻 **Full Stack Developer en formación** apasionada por crear soluciones web y seguir aprendiendo cada día.
 
